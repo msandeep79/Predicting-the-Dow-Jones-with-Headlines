@@ -11,6 +11,7 @@
 
 # In[333]:
 
+import utils.session
 import pandas as pd
 import numpy as np
 import tensorflow as tf
